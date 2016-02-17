@@ -6,3 +6,34 @@ Your ship has crashed on an unknown planet, you must retrieve the necessary part
 
 ## Game map
 ![](http://s23.postimg.org/q5i5am80b/Mapa.jpg)
+
+## Items & NPCs
+* Essential items:
+1. Transmitter: key piece to mount the beacon
+1. Power Source: key piece to mount the beacon
+1. Antenna: key piece to mount the beacon
+Other Items:
+	Gun: increase your base damage
+Power Armor: increase your base defense and you can pass the “thorny path” without damage
+	Jump Boots: Climb path no extra cost (now -1 supply)
+Rock: You can use for block the monster cave (avoid combat the monster) or block the waterfall (you can get the robot)
+Fuel: It can be used on a machine that is at the Base Operations for extra supplies or can be used on Altar for burn supplies
+Altar: If you burn your own supplies here the beast leave the Big Nest for eat and you can get the Power Source without fight
+	Robot: That robot can create the beacon and prepares supplies without penalty
+Important Location
+	Home base: Shelter of our character, it equipped with:
+Radar: It tells us where the items that need to find and other interesting objects are. (No supply cost action)
+Cutting machine: It need Fuel to function, prepare more supplies than manually (-1 supply cost action)
+Work Table: You can prepare the animals that you've captured to create supplies or you can create the beacon if you have the materials (supply cost action)
+Medic station: Heal yourself (supply cost action).
+	Jungle: Here are the animals you can capture for create supplies
+NPC
+Monster hawk: Protect the Power Source
+Monster bear: Protect the Transmitter
+Monster eel: Protect the Antenna
+Random monsters: monsters in the jungle 
+Special Feature
+Supply system: Your actions have a cost of energy to replenish you must feed, almost all actions of the game will make you lose supplies, if you are injured you lose twice.	
+Win/Lose Condition
+Win: You can create the beacon and you have enough supplies to create it without starving
+Lose: Monsters kill you, or you die of starve
