@@ -26,18 +26,23 @@ Your ship has crashed on an unknown planet, you must retrieve the necessary part
 
 * Important Location
 
-	Home base: Shelter of our character, it equipped with:
-Radar: It tells us where the items that need to find and other interesting objects are. (No supply cost action)
-Cutting machine: It need Fuel to function, prepare more supplies than manually (-1 supply cost action)
-Work Table: You can prepare the animals that you've captured to create supplies or you can create the beacon if you have the materials (supply cost action)
-Medic station: Heal yourself (supply cost action).
-	Jungle: Here are the animals you can capture for create supplies
-NPC
-Monster hawk: Protect the Power Source
-Monster bear: Protect the Transmitter
-Monster eel: Protect the Antenna
-Random monsters: monsters in the jungle 
-Special Feature
+1. Home base: Shelter of our character, it equipped with:
+2. Radar: It tells us where the items that need to find and other interesting objects are. (No supply cost action)
+3. Cutting machine: It need Fuel to function, prepare more supplies than manually (-1 supply cost action)
+4. Work Table: You can prepare the animals that you've captured to create supplies or you can create the beacon if you have the materials (supply cost action)
+5. Medic station: Heal yourself (supply cost action).
+6. Jungle: Here are the animals you can capture for create supplies
+7. Thorny path: If you don't have the power armor you get damage every time you pass this path
+ 
+* NPC
+
+1. Monster hawk: Protect the Power Source
+2. Monster bear: Protect the Transmitter
+3. Monster eel: Protect the Antenna
+4. Random monsters: monsters in the jungle 
+
+## Special Feature
+
 Supply system: Your actions have a cost of energy to replenish you must feed, almost all actions of the game will make you lose supplies, if you are injured you lose twice.	
 Win/Lose Condition
 Win: You can create the beacon and you have enough supplies to create it without starving
