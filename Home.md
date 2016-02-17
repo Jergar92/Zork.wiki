@@ -8,10 +8,7 @@ Your ship has crashed on an unknown planet, you must retrieve the necessary part
 ![](http://s23.postimg.org/q5i5am80b/Mapa.jpg)
 
 ## Items & NPCs
-* Essential items:
-1. Transmitter: key piece to mount the beacon
-1. Power Source: key piece to mount the beacon
-1. Antenna: key piece to mount the beacon
+* Essential items: 1. Transmitter: key piece to mount the beacon 2. Power Source: key piece to mount the beacon 3. Antenna: key piece to mount the beacon
 Other Items:
 	Gun: increase your base damage
 Power Armor: increase your base defense and you can pass the “thorny path” without damage
