@@ -8,19 +8,24 @@ Your ship has crashed on an unknown planet, you must retrieve the necessary part
 ![](http://s23.postimg.org/q5i5am80b/Mapa.jpg)
 
 ## Items & NPCs
-* Essential items: 
+* Essential items
+
 1. Transmitter: key piece to mount the beacon.
 2. Power Source: key piece to mount the beacon.
 3. Antenna: key piece to mount the beacon.
+
 * Other Items:
-	1. Gun: increase your base damage
+
+1. Gun: increase your base damage
 2. Power Armor: increase your base defense and you can pass the “thorny path” without damage
-	3. Jump Boots: Climb path no extra cost (now -1 supply)
+3. Jump Boots: Climb path no extra cost (now -1 supply)
 4. Rock: You can use for block the monster cave (avoid combat the monster) or block the waterfall (you can get the robot)
 5. Fuel: It can be used on a machine that is at the Base Operations for extra supplies or can be used on Altar for burn supplies
 6. Altar: If you burn your own supplies here the beast leave the Big Nest for eat and you can get the Power Source without fight
-	7. Robot: That robot can create the beacon and prepares supplies without penalty
-Important Location
+7. Robot: That robot can create the beacon and prepares supplies without penalty
+
+* Important Location
+
 	Home base: Shelter of our character, it equipped with:
 Radar: It tells us where the items that need to find and other interesting objects are. (No supply cost action)
 Cutting machine: It need Fuel to function, prepare more supplies than manually (-1 supply cost action)
