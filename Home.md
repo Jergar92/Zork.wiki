@@ -45,5 +45,7 @@ Your ship has crashed on an unknown planet, you must retrieve the necessary part
 
 Supply system: Your actions have a cost of energy to replenish you must feed, almost all actions of the game will make you lose supplies, if you are injured you lose twice.	
 Win/Lose Condition
-Win: You can create the beacon and you have enough supplies to create it without starving
+***
+
+Win: You can create the beacon and you have enough supplies to create it without starving.
 Lose: Monsters kill you, or you die of starve
