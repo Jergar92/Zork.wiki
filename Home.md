@@ -5,7 +5,7 @@ Welcome to the Zork wiki!
 Your ship has crashed on an unknown planet, you must retrieve the necessary parts of your destroyed ship scattered around the area and build a beacon for help, your resources are limited and will have to find more to survive.
 
 ## Game map
-![](http://s23.postimg.org/q5i5am80b/Mapa.jpg)
+![](http://subefotos.com/ver/?428de8b9e3f8ac5ef0a38baa556809f9o.jpg)
 
 ## Items & NPCs
 * ### Essential items
@@ -32,7 +32,7 @@ Your ship has crashed on an unknown planet, you must retrieve the necessary part
 4. Work Table: You can prepare the animals that you've captured to create supplies or you can create the beacon if you have the materials (supply cost action)
 5. Medic station: Heal yourself (supply cost action).
 6. Jungle: Here are the animals you can capture for create supplies
-7. Thorny path: If you don't have the power armor you get damage every time you pass this path
+7. Thorny forest: If you don't have the power armor you get damage every time you pass this path
  
 * ### NPC
 
