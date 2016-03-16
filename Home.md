@@ -5,7 +5,7 @@ Welcome to the Zork wiki!
 Your ship has crashed on an unknown planet, you must retrieve the necessary parts of your destroyed ship scattered around the area and build a beacon for help, your resources are limited and will have to find more to survive.
 
 ## Game map
-![](http://subefotos.com/ver/?428de8b9e3f8ac5ef0a38baa556809f9o.jpg)
+![](http://fotos.subefotos.com/428de8b9e3f8ac5ef0a38baa556809f9o.jpg)
 
 ## Items & NPCs
 * ### Essential items
